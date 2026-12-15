@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "Convergence of ballistic deposition to the directed landscape"
+type: software
+repository-code: "https://github.com/szaninovich-hub/Ballistic_Deposition_KPZ"
+authors:
+  - family-names: "TODO-Family-Name-1"
+    given-names: "TODO-Given-Name-1"
+    affiliation: "TODO-Institution-1"
+  - family-names: "TODO-Family-Name-2"
+    given-names: "TODO-Given-Name-2"
+    affiliation: "TODO-Institution-2"
+keywords:
+  - ballistic deposition
+  - KPZ universality class
+  - directed landscape
+preferred-citation:
+  type: article
+  title: "TODO: Title of the paper"
+  authors:
+    - family-names: "TODO-Family-Name-1"
+      given-names: "TODO-Given-Name-1"
+    - family-names: "TODO-Family-Name-2"
+      given-names: "TODO-Given-Name-2"
+  year: 2026
+  # Once the preprint is posted, uncomment and fill in:
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:XXXX.XXXXX"
+  # url: "https://arxiv.org/abs/XXXX.XXXXX"
