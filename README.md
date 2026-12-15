@@ -41,9 +41,9 @@ gradients · KPZ fixed point · directed landscape
 Each site $i \in \mathbb{Z}$ carries an independent rate-one Poisson clock.
 When the clock at $i$ rings, only the height at $i$ changes, according to
 
-$$
+```math
 h_i \longleftarrow \max\{\, h_{i-1},\; h_i + 1,\; h_{i+1} \,\}.
-$$
+```
 
 The falling particle either lands on top of its own column or attaches to the
 side of a taller neighbor. A single update can therefore fill an arbitrarily
@@ -55,7 +55,7 @@ jump to that site from a neighbor and earn zero. Unlike in corner growth, a
 path may return to a column and use the same clock on both sides of an
 excursion. Let $H_{a,b}(i,j)$ be the largest reward of a path from $(i,a)$ to
 $(j,b)$. Then the height at time $b$ from an initial profile $f$ at time $a$ is
-$\max_i \{ f_i + H_{a,b}(i,j) \}$.
+$`\max_i \{ f_i + H_{a,b}(i,j) \}`$.
 
 ## Main results
 
@@ -64,9 +64,9 @@ scales of the Kardar–Parisi–Zhang class [KPZ86], and identifies the scaling
 limit of the field that propagates all initial heights in a common clock
 environment.
 
-Write $v(r) = \lim_{S\to\infty} S^{-1}\,\mathbb{E}\,h^r_0(S)$ for the speed
+Write $`v(r) = \lim_{S\to\infty} S^{-1}\,\mathbb{E}\,h^r_0(S)`$ for the speed
 of growth from the initial line $h^r_i(0) = -ri$, and
-$g(c) = \inf_r \{ v(r) - rc \}$ for the shape.
+$`g(c) = \inf_r \{ v(r) - rc \}`$ for the shape.
 
 **Theorem A (shape and equilibrium).** The seed height satisfies
 $S^{-1} H^+_{0,S}(0, \lfloor cS \rfloor) \to g(c)$ in every moment norm for
@@ -78,40 +78,40 @@ integer valued, can be realized as a function of the past clocks, and these
 realizations are ordered in the price $r$.
 
 **Theorem B (compressibility).** At equilibrium $\nu^r$, the static
-compressibility $\chi(r) = \lim_n n^{-1}\,\mathrm{Var}(h_n - h_0)$ is finite,
+compressibility $`\chi(r) = \lim_n n^{-1}\,\mathrm{Var}(h_n - h_0)`$ is finite,
 strictly positive and locally Hölder continuous. Under diffusive scaling, the
 stationary height profile converges to a two-sided Brownian motion with
 variance $\chi(r)$ per unit length.
 
 **Theorem C (convergence to the directed landscape).** Set
 
-$$
+```math
 \sigma(r) = \bigl(a(r)\,\chi(r)^2/2\bigr)^{1/3}, \qquad
 \ell(r) = \bigl(2\,a(r)^2\,\chi(r)\bigr)^{1/3},
-$$
+```
 
 and rescale heights by $D_S = \sigma(r) S^{1/3}$ and space by
 $L_S = \ell(r) S^{2/3}$ around the characteristic direction $c = v'(r)$.
 Along any deterministic sequence $S \to \infty$, with $r$ in an interior
 compact, the rescaled four-parameter reward field converges in law to the
 directed landscape $\mathcal{L}$ of Dauvergne, Ortmann and Virág [DOV22],
-locally uniformly on $\{(x,s;y,t) : s < t\}$. The convergence can be
+locally uniformly on $`\{(x,s;y,t) : s < t\}`$. The convergence can be
 realized almost surely and in every moment norm in a coupling across scales.
 
 **Theorem D (three growth laws).** In one common environment, the rescaled
 heights from a seed, from a line and from equilibrium converge to
 $\mathcal{L}(0,0;y,t)$, $\max_x \mathcal{L}(x,0;y,t)$ and
-$\max_x \{\beta(x) + \mathcal{L}(x,0;y,t)\}$, with $\beta$ an independent
+$`\max_x \{\beta(x) + \mathcal{L}(x,0;y,t)\}`$, with $\beta$ an independent
 two-sided Brownian motion of variance two. The one-point limits are the GUE
 Tracy–Widom law, $2^{-2/3}$ times the GOE Tracy–Widom law, and the
 Baik–Rains law, with matching asymptotics for means and variances. For
 instance, from flat initial data,
 
-$$
+```math
 \frac{h_0(S) - S\,v(0)}{\sigma(0)\,S^{1/3}} \Longrightarrow 2^{-2/3} G_1,
 \qquad
 \frac{\mathrm{Var}\,h_0(S)}{S^{2/3}} \longrightarrow 2^{-4/3}\,\sigma(0)^2\,\mathrm{Var}\,G_1,
-$$
+```
 
 where $G_1$ has the GOE Tracy–Widom law.
 
