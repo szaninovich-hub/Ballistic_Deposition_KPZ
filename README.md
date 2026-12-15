@@ -1,7 +1,5 @@
 # KPZ Universality for Ballistic Deposition and Convergence to the Directed Landscape
 
-**TODO: Authors**
-
 *Working draft, December 2026. arXiv: not yet posted.*
 
 > **Note on formal verification.** The results of this paper have **not yet
@@ -183,18 +181,15 @@ The paper is organized in seven parts.
 | [`paper/Universality_ballistic_deposition.pdf`](paper/Universality_ballistic_deposition.pdf) | The paper (working draft, December 2026). |
 | [`lean/`](lean/) | Reserved for the Lean 4 formalization. Currently empty. |
 | [`ReadMeLean.md`](ReadMeLean.md) | Status of the Lean formalization. |
-| [`CITATION.cff`](CITATION.cff) | Citation metadata. |
 
 ## Citation
 
-TODO: Replace with the final reference once the preprint is posted.
-
 ```bibtex
-@misc{TODO2026ballistic,
-  author = {TODO},
+@misc{ballisticKPZ2026,
   title  = {{KPZ} Universality for Ballistic Deposition and Convergence to the Directed Landscape},
   year   = {2026},
-  note   = {Working draft}
+  note   = {Working draft},
+  howpublished = {\url{https://github.com/szaninovich-hub/Ballistic_Deposition_KPZ}}
 }
 ```
 
