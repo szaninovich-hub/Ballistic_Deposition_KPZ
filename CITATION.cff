@@ -1,8 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the paper below."
-title: "Convergence of ballistic deposition to the directed landscape"
+title: "KPZ Universality for Ballistic Deposition and Convergence to the Directed Landscape"
 type: software
 repository-code: "https://github.com/szaninovich-hub/Ballistic_Deposition_KPZ"
+abstract: >-
+  We study the continuous-time ballistic deposition model on Z and prove
+  convergence of the rescaled point-to-point reward field, jointly in both
+  space-time endpoints, to the directed landscape. Consequences include the
+  GOE and GUE Tracy-Widom limits for flat and seed data, the Baik-Rains limit
+  at equilibrium, precise variance asymptotics, and approximation of
+  geodesics by discrete optimizers.
 authors:
   - family-names: "TODO-Family-Name-1"
     given-names: "TODO-Given-Name-1"
@@ -12,11 +19,15 @@ authors:
     affiliation: "TODO-Institution-2"
 keywords:
   - ballistic deposition
-  - KPZ universality class
+  - random growth
+  - last passage percolation
+  - stationary gradients
+  - KPZ fixed point
   - directed landscape
 preferred-citation:
   type: article
-  title: "TODO: Title of the paper"
+  title: "KPZ Universality for Ballistic Deposition and Convergence to the Directed Landscape"
+  status: preprint
   authors:
     - family-names: "TODO-Family-Name-1"
       given-names: "TODO-Given-Name-1"
