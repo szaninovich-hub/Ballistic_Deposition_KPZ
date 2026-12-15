@@ -9,6 +9,9 @@
 > and will be developed in the [`lean/`](lean/) directory. See
 > [`ReadMeLean.md`](ReadMeLean.md) for its current status.
 
+This project was directed by Pablo Groisman, Alejandro F. Ramírez,
+Santiago Saglietti and Sebastián Zaninovich.
+
 This repository contains the
 [paper](paper/Universality_ballistic_deposition.pdf) and will host its Lean
 formalization (`lean/`) once that work begins.
